@@ -1,0 +1,6 @@
+{
+  "name": "Grand Empire Marquee",
+  "description": "Grand Empire Marquee (Grand Empire Hall) at 88/3 Tufail Road, Saddar Roundabout, Saddar Cantt, Lahore. Classic wedding and event venue for 200+ guests with crystal chandeliers, warm golden lighting, and in-house catering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
